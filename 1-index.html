@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afterglow — Nova Rae | Official Release</title>
+<meta name="description" content="Afterglow, the new single by Nova Rae. Listen to the preview, read the credits, and find it on your platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <span class="mark">NOVA&nbsp;RAE</span>
+  <span class="mark dim">SINGLE · 2026</span>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow reveal">New single</p>
+      <h1 class="title reveal">AFTER<span>GLOW</span></h1>
+      <p class="tagline reveal">A slow-burn synth track about the light that stays after the moment ends.</p>
+
+      <!-- PLAYER -->
+      <div class="player reveal" id="player">
+        <button class="play-btn" id="playBtn" aria-label="Play preview">
+          <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
+        </button>
+        <div class="track-meta">
+          <div class="track-row">
+            <span class="track-name">Afterglow (preview)</span>
+            <span class="track-time"><span id="cur">0:00</span> / <span id="dur">0:00</span></span>
+          </div>
+          <div class="progress" id="progress"><div class="progress-fill" id="fill"></div></div>
+        </div>
+        <audio id="audio" src="assets/afterglow-preview.mp3" preload="metadata"></audio>
+      </div>
+
+      <div class="hero-actions reveal">
+        <a class="btn primary" href="#listen">Listen everywhere</a>
+        <a class="btn ghost" href="#credits">Credits</a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal">
+      <img src="assets/cover.png" alt="Afterglow cover art: a pale ringed moon over a violet horizon" width="520" height="520">
+    </div>
+  </section>
+
+  <!-- LISTEN / LINKS -->
+  <section class="listen" id="listen">
+    <h2 class="section-title reveal">Listen</h2>
+    <div class="link-grid">
+      <a class="listen-card reveal" href="https://open.spotify.com/search/Nova%20Rae%20Afterglow" target="_blank" rel="noopener">
+        <span class="lc-name">Spotify</span><span class="lc-arrow">→</span>
+      </a>
+      <a class="listen-card reveal" href="https://music.youtube.com/search?q=Nova+Rae+Afterglow" target="_blank" rel="noopener">
+        <span class="lc-name">YouTube Music</span><span class="lc-arrow">→</span>
+      </a>
+      <a class="listen-card reveal" href="https://music.apple.com/us/search?term=Nova%20Rae%20Afterglow" target="_blank" rel="noopener">
+        <span class="lc-name">Apple Music</span><span class="lc-arrow">→</span>
+      </a>
+      <a class="listen-card reveal" href="https://soundcloud.com/search?q=Nova%20Rae%20Afterglow" target="_blank" rel="noopener">
+        <span class="lc-name">SoundCloud</span><span class="lc-arrow">→</span>
+      </a>
+    </div>
+    <p class="listen-note reveal">Demo page: platform links point to search for this fictional release.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2 class="section-title reveal">About the track</h2>
+    <p class="reveal">Afterglow was written in one night and produced over six weeks. A single arpeggiated synth carries the whole song, recorded to tape and back until the edges went soft. It is the first single from Nova Rae's upcoming EP <em>Low Orbit</em>.</p>
+  </section>
+
+  <!-- CREDITS -->
+  <section class="credits" id="credits">
+    <h2 class="section-title reveal">Credits</h2>
+    <dl class="credit-list">
+      <div class="credit-row reveal"><dt>Written &amp; performed by</dt><dd>Nova Rae</dd></div>
+      <div class="credit-row reveal"><dt>Produced by</dt><dd>Nova Rae &amp; Jules Ferro</dd></div>
+      <div class="credit-row reveal"><dt>Mixed by</dt><dd>Jules Ferro, Studio Meridian</dd></div>
+      <div class="credit-row reveal"><dt>Mastered by</dt><dd>Priya Chandran, Halflife Mastering</dd></div>
+      <div class="credit-row reveal"><dt>Cover art</dt><dd>Studio commission, 2026</dd></div>
+      <div class="credit-row reveal"><dt>Label</dt><dd>Independent release</dd></div>
+    </dl>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Nova Rae</span>
+  <a href="https://github.com/rohanthakur0410-art/moondevs-release-page" target="_blank" rel="noopener">Built as a release-page demo, source on GitHub</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
