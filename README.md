@@ -1,4 +1,4 @@
-# Afterglow — Release Page
+# Afterglow Release Page
 
 A one-page release site for "Afterglow", a fictional new single by the fictional
 artist Nova Rae. Built as the "Release page" option of The Moon Devs Studio Tool
@@ -34,8 +34,8 @@ Fonts: Syne + Inter via Google Fonts (page works without them too).
 
 ## How the assets were made
 
-- `assets/cover.svg` — hand-written SVG (rendered to `cover.png` for the page): gradient sky, ringed moon, wordmark.
-- `assets/afterglow-preview.mp3` — a 30-second ambient synth loop generated with
+- `assets/cover.svg` - hand-written SVG (rendered to `cover.png` for the page): gradient sky, ringed moon, wordmark.
+- `assets/afterglow-preview.mp3` - a 30-second ambient synth loop generated with
   ffmpeg (layered detuned sines, slow filter sweep, fade in/out).
 
 ## What I'd add next
